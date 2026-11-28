@@ -5,6 +5,7 @@
       # Used to format Lua code
       stylua
       google-java-format
+      haskellPackages.fourmolu
     ];
     plugins.conform-nvim = {
       enable = true;
@@ -26,6 +27,8 @@
           lua = [ "stylua" ];
 
           java = [ "google-java-format" ];
+
+          haskell = [ "fourmolu" ];
           # Conform can also run multiple formatters sequentially
           # python = [ "isort "black" ];
           #

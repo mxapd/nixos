@@ -91,6 +91,7 @@
         hls = {
           enable = true;
           installGhc = true;  # global GHC so HLS works outside devshells too
+          settings.haskell.formattingProvider = "fourmolu";
         };
       };
 
