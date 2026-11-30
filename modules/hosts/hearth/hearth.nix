@@ -66,7 +66,7 @@
 
 	  # --PROGRAMS--
           environment.systemPackages = with pkgs; [
-            discord-canary
+            discord
             wl-clipboard
             tree
             btop

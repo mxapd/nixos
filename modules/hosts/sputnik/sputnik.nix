@@ -76,7 +76,7 @@
 	    tree
 	    wl-clipboard
 	    obsidian
-	    discord-canary
+	    discord
 	    slack
 	    spotify
 	    libreoffice
