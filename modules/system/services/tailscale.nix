@@ -6,6 +6,7 @@
     networking.hosts = {
       "100.64.0.14" = [ "ancient" "gitea.ancient.com"];
       #"100.64.0.Y" = [ "hermes" ];
+      #"100.64.0.X" = [ "newhost" ]; # TODO: set once newhost joins the tailnet
       "100.64.0.6" = [ "hearth" ];
       "100.64.0.7" = [ "sputnik" ];
 

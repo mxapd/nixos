@@ -7,7 +7,7 @@
       mode = "0600";
     };
 
-    home-manager.users.xam.programs.ssh.settings."ancient hermes hearth sputnik" = {
+    home-manager.users.xam.programs.ssh.settings."ancient hermes hearth sputnik newhost" = {
       User = "xam";
       IdentityFile = "/home/xam/.ssh/access-sputnik";
       IdentitiesOnly = "yes";
